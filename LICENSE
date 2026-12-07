@@ -1,0 +1,346 @@
+AXIOM DUAL LICENSE 1.0.0
+
+Copyright (c) 2026 Tarun Gaur
+Author and Architect: Tarun Gaur
+Project: AXIOM Framework (Atomic eXpression of Intent and Outcome Management)
+Website: https://axiomframework.org
+Licensing contact: https://www.linkedin.com/in/appliedagi/
+
+Required Notice: Copyright (c) 2026 Tarun Gaur. AXIOM Framework.
+https://axiomframework.org
+
+LICENSING MODEL
+
+AXIOM is a publicly accessible knowledge initiative for human and agentic
+collaboration across the complete Product Lifecycle. The Licensed Materials
+are available under one of two licensing paths:
+
+1. The AXIOM Noncommercial License 1.0.0, set out in Part A, which grants
+   permission for qualifying noncommercial purposes without a separate
+   written authorization.
+2. A separate AXIOM Commercial License, granted through signed written
+   authorization by the Licensor, subject to the terms of that authorization
+   and the Commercial Use & Attribution Policy in Part B.
+
+Part B is a policy for obtaining commercial authorization. It is not itself
+an offer or grant of commercial rights. Public access, attribution, a
+request for approval, or a voluntary contribution does not by itself grant
+commercial permission.
+
+PART A. AXIOM NONCOMMERCIAL LICENSE 1.0.0
+
+1. Definitions
+
+"Licensor" means Tarun Gaur, to the extent he owns or is authorized to
+license the relevant Licensed Materials, or another identified rights holder
+expressly offering those materials under this license.
+
+"You" means the individual or legal entity exercising rights granted under
+this license. An individual acting for an organization must have authority
+to act on its behalf.
+
+"Licensed Materials" means the AXIOM publications, documentation,
+specifications, conformance materials, schemas, registries, examples,
+reference implementations, source code, test suites and other materials
+expressly made available by the Licensor under this license, including the
+versions of those materials so designated. Separately identified third-party
+materials and materials offered under other terms are excluded to the extent
+of those other terms.
+
+"Use" means an act involving the Licensed Materials for which permission
+from the Licensor is required under applicable intellectual property law.
+
+"Noncommercial Purpose" means a purpose not primarily directed toward
+commercial advantage, commercial operations, monetary compensation or the
+realization of a business opportunity for You or another party.
+
+"Commercial Purpose" means a purpose primarily directed toward commercial
+advantage, business operations, monetary compensation or the realization of
+a business opportunity, whether or not revenue or profit has yet been earned.
+Examples are provided in Part B.
+
+"Your Organization" means any entity on whose behalf You exercise the
+rights granted by this license.
+
+2. Acceptance
+
+The permissions in Part A are conditional on compliance with its terms. By
+exercising a right granted by this license, You accept the conditions of
+that permission. Merely accessing or reading publicly available materials,
+or exercising a right independently available under law, does not by itself
+constitute acceptance of this license.
+
+3. Copyright Permission
+
+Subject to these terms, the Licensor grants You a worldwide, non-exclusive,
+royalty-free copyright license to reproduce, use, study, display, perform,
+modify, translate and create derivative works from the Licensed Materials
+solely for Noncommercial Purposes. Distribution is permitted only under
+Section 5. No permission for a Commercial Purpose is granted by Part A.
+
+4. Permitted Noncommercial Purposes
+
+Qualifying purposes include personal study, hobby projects, teaching,
+academic research, experimentation, independent evaluation, public-interest
+research and community contributions, provided that the relevant Use is
+noncommercial.
+
+Use by educational institutions, charitable organizations, public research
+organizations, government institutions, public health organizations and
+other public-interest organizations is permitted when the particular Use
+has a Noncommercial Purpose. Receiving research funding, grants or ordinary
+reimbursement of expenses does not by itself make an activity commercial.
+An organization's legal status or funding source does not automatically
+qualify all of its activities as noncommercial.
+
+Reading, reviewing, discussing and independently evaluating AXIOM's published
+ideas without exercising exclusive intellectual property rights is not
+restricted by this license. An evaluation involving a Use primarily directed
+toward commercial adoption requires separate commercial authorization.
+
+5. Redistribution and Adaptation
+
+You may share copies of the Licensed Materials, including noncommercial
+adaptations, for Noncommercial Purposes. Each recipient must receive a copy
+of this license, or a stable link to its exact version, and all applicable
+copyright, attribution and Required Notice statements. Preserve notices
+applicable to the portions You distribute.
+
+Identify material changes and translations clearly. Do not represent an
+altered version as an official AXIOM publication or a ratified AXIOM standard.
+You may apply terms to Your original contributions, but may not purport to
+relicense the Licensor's material or remove conditions applicable to it.
+Recipients obtain their permissions to the original Licensed Materials
+directly from the applicable Licensor, not through a sublicense from You.
+Commercial distribution is not authorized by Part A.
+
+6. Patent Permission
+
+To the extent the Licensor controls patent claims necessarily infringed by
+Your permitted Use of the Licensed Materials as supplied, the Licensor grants
+You a worldwide, non-exclusive, royalty-free patent license under those
+claims solely for Uses authorized by Part A. This does not grant rights
+under third-party patents or claims infringed only by Your modifications or
+combinations with other materials. No representation is made that relevant
+patents exist or that any Use is free from third-party patent claims.
+
+If You make a written claim that the Licensed Materials infringe or
+contribute to infringement of a patent, the patent permission under this
+license terminates immediately for You. If Your Organization makes such a
+claim, the patent permission terminates for Your work on its behalf.
+
+7. Attribution, Identity and Endorsement
+
+Retain applicable author, copyright and license notices when distributing
+the Licensed Materials. Credit AXIOM appropriately in adaptations and
+identify their unofficial status. Noncommercial users are not required to
+publish a website credit solely as a condition of Part A.
+
+The license does not grant ownership of the AXIOM name, logos, branding or
+other identifying marks, or permission to imply endorsement, affiliation,
+certification, accreditation or verified conformance. Truthful references
+and legally permitted uses of names and marks remain unaffected.
+
+8. Rights Reserved and Independent Work
+
+Except for permissions expressly granted, the Licensor reserves all rights
+that the Licensor holds. You may not assign, transfer or sublicense the
+permissions under Part A. The Licensor remains free to grant other licenses.
+
+Nothing in this license restricts fair use, fair dealing, lawful quotation,
+criticism, reporting, independent research, independently created work or any
+other activity that does not require the Licensor's permission under
+applicable law. The license does not assert copyright ownership over ideas,
+concepts, facts, methods, processes, principles or systems as such.
+Independent implementations are not subject to this license solely because
+they implement an idea or method described by AXIOM. Any separate patent,
+trademark or contractual rights remain subject to applicable law.
+
+9. Violations and Termination
+
+If You breach a condition of this license or exercise rights beyond its
+scope, the Licensor may notify You in writing. For Your first notified
+violation, the permissions granted under Part A will continue if You restore
+full compliance and take reasonable steps to remedy the violation within 32
+days of receiving that notice. This cure period does not grant any commercial
+permission or otherwise authorize conduct outside the license.
+
+If You do not cure that first notified violation within the stated period,
+or if You commit a subsequent notified violation, Your permissions under
+Part A terminate automatically. The patent termination in Section 6 operates
+independently. A terminated license may be reinstated only by express
+written permission from the Licensor. Termination does not itself terminate
+valid direct licenses held by compliant recipients. Sections concerning
+reserved rights, disclaimers, liability and accrued obligations survive
+termination to the extent applicable.
+
+10. No Warranty and Limitation of Liability
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE LICENSED MATERIALS ARE
+PROVIDED "AS IS" AND "AS AVAILABLE", WITHOUT EXPRESS, IMPLIED OR STATUTORY
+WARRANTIES OR CONDITIONS, INCLUDING WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE, ACCURACY, COMPLETENESS, NON-INFRINGEMENT, SECURITY
+OR RELIABILITY.
+
+TO THE MAXIMUM EXTENT PERMITTED BY APPLICABLE LAW, THE LICENSOR SHALL NOT BE
+LIABLE FOR ANY CLAIM, LOSS OR DAMAGE ARISING FROM THE LICENSED MATERIALS,
+THEIR USE OR THESE TERMS, WHETHER IN CONTRACT, TORT OR OTHERWISE, INCLUDING
+DIRECT, INDIRECT, INCIDENTAL, SPECIAL, CONSEQUENTIAL OR EXEMPLARY DAMAGES,
+LOSS OF DATA, BUSINESS INTERRUPTION OR LOST PROFITS, EVEN IF ADVISED OF THE
+POSSIBILITY OF SUCH DAMAGE.
+
+Nothing in these terms excludes liability or rights that cannot lawfully be
+excluded or limited.
+
+11. Version and Other Terms
+
+Part A applies to the version of the Licensed Materials offered under it.
+Later revisions of this license or the project do not automatically alter
+permissions validly granted for earlier versions. No maintenance, support,
+updates, certification or future releases are promised. If a provision is
+unenforceable, the remaining provisions continue to apply to the extent
+permitted by law.
+
+PART B. AXIOM FRAMEWORK: COMMERCIAL USE & ATTRIBUTION POLICY
+
+Policy version: 1.0.0
+
+1. Commercial Use Requires Explicit Written Approval
+
+Any Use of the Licensed Materials for a Commercial Purpose requires prior,
+explicit written authorization from the applicable copyright holder or its
+authorized representative. This includes, where the activity involves rights
+controlled by the Licensor:
+
+- Internal business and enterprise adoption, including product lifecycle
+  governance, knowledge management and AI-assisted or agentic workflows.
+- Development, production deployment, operation or distribution of commercial
+  products, services, tools and platforms incorporating Licensed Materials.
+- Paid consulting, training, integration, customer implementation or managed
+  services involving the Licensed Materials.
+- Commercial reproduction, adaptation, bundling, resale or licensing of
+  AXIOM publications, specifications, schemas, tools or other Licensed Materials.
+- Commercial pilots, proofs of concept and evaluations undertaken to support
+  a business opportunity, even before revenue is generated.
+
+These examples do not expand the Licensor's intellectual property rights or
+restrict independent activity protected by Section 8 of Part A.
+
+2. Free Commercial Licensing
+
+The current policy is to grant eligible commercial users non-exclusive,
+royalty-free commercial licenses upon request, subject to approval and
+agreement to the attribution requirements below. No license fee or donation
+is required under the current free commercial licensing policy.
+
+Approval is not automatic. Each authorization must identify the licensee,
+covered project(s), covered materials and versions, permitted activities,
+any redistribution permissions, duration and additional conditions. It must
+be signed by the applicable rights holder or an authorized representative.
+The authorized licensee must accept its terms before exercising the commercial
+rights granted. A request, acknowledgement or silence is not approval.
+
+The Licensor may revise the policy for future authorizations. Changes do not
+retroactively alter the terms of an existing signed authorization. Commercial
+rights are governed by the applicable signed authorization, not Part A's
+noncommercial grant. Any waiver or variation of this policy must be expressly
+stated in that authorization.
+
+3. How to Request Commercial Approval
+
+Contact Tarun Gaur, Author and Architect of AXIOM Framework:
+https://www.linkedin.com/in/appliedagi/
+
+Include the following information:
+
+- Company or organization name and, if applicable, legal entity name.
+- Project or product name and a brief description of the intended AXIOM use.
+- Intended activities: internal use, adaptation, production deployment,
+  consulting, integration, distribution or other relevant activities.
+- AXIOM materials and versions, if known.
+- Primary contact name and business email address.
+- Public website, product page or public documentation URL where attribution
+  will be displayed.
+
+Do not submit confidential source code, customer data or sensitive information
+unless separately requested through an agreed secure channel.
+
+If approved, the applicant will receive a signed written commercial
+authorization describing the permitted scope and conditions. A new or
+expanded project, affiliate, material version or distribution activity is not
+covered unless expressly included in that authorization.
+
+4. Mandatory Attribution Requirements
+
+As a condition of free commercial authorization, both of the following
+attribution requirements apply, unless the Licensor expressly approves an
+alternative in the signed authorization.
+
+4.1 Source Code or Project Documentation
+
+Preserve the original copyright, license and Required Notice statements in
+any copies of Licensed Materials. Include the following credit in the main
+project source files, a principal project README, or equivalent project
+documentation, as appropriate to the implementation:
+
+    Powered by the AXIOM Framework (https://axiomframework.org).
+    Used with written permission.
+
+If the project has no source code, place the credit in its principal project
+or methodology documentation. Where the official repository URL is supplied
+in the written authorization, include that URL with the credit.
+
+This requirement does not require disclosure of proprietary source code,
+internal documentation, confidential information or customer data. It does
+not require licensing independently created project materials under AXIOM's
+license.
+
+4.2 Public Website or Public Documentation
+
+Display a clear, visible and human-readable credit on the organization's
+website, relevant product page or publicly accessible product documentation:
+
+    Built with AXIOM Framework
+
+Link the words "AXIOM Framework" to the official AXIOM repository URL
+identified in the signed authorization. Until such a repository URL is
+identified, use https://axiomframework.org as the official attribution link.
+
+Keep the credit reasonably accessible for the duration of the authorized
+commercial use. Do not hide it in metadata, source code alone or content
+unavailable to ordinary readers. For projects without an appropriate public
+website or documentation, an alternative attribution location must receive
+prior written approval. An internal-only project is not automatically exempt.
+
+5. Attribution Is Not Endorsement or Certification
+
+The prescribed attribution identifies use of AXIOM and the origin of its
+materials. Commercial authorization is not a conformance assessment,
+certification, accreditation, endorsement, partnership or warranty. Any
+conformance claim must be supported by the applicable AXIOM Conformance
+Standard and appropriate evidence. No use of logos or branding beyond the
+approved textual attribution is granted unless separately authorized or
+otherwise permitted by law.
+
+6. Responsibility, Safety and Disclaimer
+
+AXIOM provides a methodology, specifications and related materials. It is not
+an operational safety certification or a guarantee of a product's fitness.
+The commercial licensee remains responsible for its products, implementations,
+AI systems, deployment decisions, verification, security, privacy, regulatory
+compliance and customer obligations. For physical or safety-critical systems,
+the licensee remains responsible for applicable engineering and safety
+validation and compliance with relevant laws and standards.
+
+The separate commercial authorization must incorporate the disclaimers and
+limitations of liability in Section 10 of Part A, subject to mandatory law.
+It must also state the consequences of noncompliance with its terms. No
+separate support, indemnity or assurance is provided unless expressly agreed.
+
+7. Contact and Official Project
+
+Author and Architect: Tarun Gaur
+Project website: https://axiomframework.org
+Licensing contact: https://www.linkedin.com/in/appliedagi/
+
+Every outcome traces back to intent.
