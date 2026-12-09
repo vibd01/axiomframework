@@ -1,0 +1,1540 @@
+{
+  "status": "proposed publication content; not executable schemas or conformance fixture",
+  "publication_version": "0.2",
+  "artifact_kinds": [
+    "atom",
+    "molecule",
+    "composition"
+  ],
+  "artifact_types": [
+    {
+      "name": "Signal",
+      "alias": "SIG",
+      "purpose": "Identify an indication that may warrant attention.",
+      "minimum": "Indication, origin, detection time where known, context, basis, uncertainty, disposition; see AX-043.",
+      "example": "Rising cancellation-related support contacts warrant investigation.",
+      "domain": "Sensing and discovery",
+      "type": "signal"
+    },
+    {
+      "name": "Idea",
+      "alias": "IDE",
+      "purpose": "Capture a conceived possibility before commitment.",
+      "minimum": "Possibility, beneficiaries or context, rationale and open assumptions; see AX-043.",
+      "example": "Consider self-service cancellation outside business hours.",
+      "domain": "Sensing and discovery",
+      "type": "idea"
+    },
+    {
+      "name": "Research Question",
+      "alias": "RQ",
+      "purpose": "Frame what needs investigation.",
+      "minimum": "Question and scope.",
+      "example": "Why do customers struggle to cancel appointments?",
+      "domain": "Sensing and discovery",
+      "type": "research_question"
+    },
+    {
+      "name": "Source",
+      "alias": "SRC",
+      "purpose": "Identify where information comes from.",
+      "minimum": "Source identity, locator, date if known, retrieval and access context.",
+      "example": "Fictional interview notes for the cancellation study.",
+      "domain": "Sensing and discovery",
+      "type": "source"
+    },
+    {
+      "name": "Observation",
+      "alias": "OBS",
+      "purpose": "Record what was observed, distinct from interpretation or measurement definition.",
+      "minimum": "Observed assertion or value and source or method; measurement context and metric reference where applicable.",
+      "example": "In a fictional pilot, median cancellation time is 75 seconds for the stated population.",
+      "domain": "Sensing and discovery",
+      "type": "observation"
+    },
+    {
+      "name": "Finding",
+      "alias": "FND",
+      "purpose": "Express a reasoned conclusion from a basis.",
+      "minimum": "Conclusion, basis, limitations and confidence rationale.",
+      "example": "Cancellation outside business hours presents friction.",
+      "domain": "Sensing and discovery",
+      "type": "finding"
+    },
+    {
+      "name": "Hypothesis",
+      "alias": "HYP",
+      "purpose": "State a proposition that can be challenged.",
+      "minimum": "Testable proposition and disconfirmation condition.",
+      "example": "Self-service cancellation reduces customer effort; reject if the defined comparison does not improve.",
+      "domain": "Sensing and discovery",
+      "type": "hypothesis"
+    },
+    {
+      "name": "Experiment",
+      "alias": "EXP",
+      "purpose": "Define a method to evaluate a proposition.",
+      "minimum": "Method, population, measure and evaluation criterion.",
+      "example": "Compare completion time for eligible users before and after self-service.",
+      "domain": "Sensing and discovery",
+      "type": "experiment"
+    },
+    {
+      "name": "Problem",
+      "alias": "PRB",
+      "purpose": "Define the gap or difficulty affecting a population.",
+      "minimum": "Affected population, need or gap, and basis.",
+      "example": "Customers with booked appointments cannot easily cancel outside office hours.",
+      "domain": "Sensing and discovery",
+      "type": "problem"
+    },
+    {
+      "name": "Opportunity",
+      "alias": "OPP",
+      "purpose": "Identify a potential improvement worth considering.",
+      "minimum": "Opportunity, beneficiaries, rationale and uncertainty.",
+      "example": "Offer self-service cancellation; adoption and effort reduction remain uncertain.",
+      "domain": "Sensing and discovery",
+      "type": "opportunity"
+    },
+    {
+      "name": "Objective",
+      "alias": "OBJ",
+      "purpose": "Define the outcome the initiative seeks.",
+      "minimum": "Desired outcome, owner and horizon.",
+      "example": "Reduce customer effort to cancel during the pilot period.",
+      "domain": "Strategy and value",
+      "type": "objective"
+    },
+    {
+      "name": "Metric",
+      "alias": "KPI",
+      "purpose": "Define how an outcome or behavior is measured; not an observed measurement.",
+      "minimum": "Definition, unit, baseline, target, population, method, period and owner; see AX-034.",
+      "example": "Median cancellation completion time in seconds for eligible users.",
+      "domain": "Strategy and value",
+      "type": "metric"
+    },
+    {
+      "name": "Market Segment",
+      "alias": "MKT",
+      "purpose": "Identify a market population and its needs.",
+      "minimum": "Population, needs and scope.",
+      "example": "Customers using scheduled appointment services.",
+      "domain": "Strategy and value",
+      "type": "market_segment"
+    },
+    {
+      "name": "Positioning",
+      "alias": "POS",
+      "purpose": "Describe intended differentiation for an audience.",
+      "minimum": "Audience, differentiation and basis.",
+      "example": "Convenient independent appointment management for booked customers.",
+      "domain": "Strategy and value",
+      "type": "positioning"
+    },
+    {
+      "name": "Value Proposition",
+      "alias": "VAL",
+      "purpose": "Describe promised value and its beneficiary.",
+      "minimum": "Promised value and beneficiary.",
+      "example": "Convenient online appointment management for booked customers.",
+      "domain": "Strategy and value",
+      "type": "value_proposition"
+    },
+    {
+      "name": "Persona",
+      "alias": "PER",
+      "purpose": "Describe target user context; not an authenticated actor or role.",
+      "minimum": "Target user context.",
+      "example": "Maya represents customers with an existing booking and limited time to call support.",
+      "domain": "Product definition",
+      "type": "persona"
+    },
+    {
+      "name": "Need",
+      "alias": "NEED",
+      "purpose": "Express a specific user or stakeholder need.",
+      "minimum": "Specific need and basis.",
+      "example": "Cancel a booked appointment without contacting support.",
+      "domain": "Product definition",
+      "type": "need"
+    },
+    {
+      "name": "Capability",
+      "alias": "CAP",
+      "purpose": "Describe an ability the product must provide.",
+      "minimum": "Ability purpose, scope and intended beneficiaries; member references when grouped.",
+      "example": "Customers can manage their appointments independently.",
+      "domain": "Product definition",
+      "type": "capability"
+    },
+    {
+      "name": "Feature",
+      "alias": "FTR",
+      "purpose": "Describe a scoped product function or offering.",
+      "minimum": "Feature purpose, scope and intended beneficiaries; member references when grouped.",
+      "example": "Self-service cancellation for eligible customers.",
+      "domain": "Product definition",
+      "type": "feature"
+    },
+    {
+      "name": "User Story",
+      "alias": "US",
+      "purpose": "Express a user's desired goal and value.",
+      "minimum": "Actor, goal and value.",
+      "example": "As a customer with a booked appointment, I want to cancel online so that I do not have to contact support.",
+      "domain": "Product definition",
+      "type": "user_story"
+    },
+    {
+      "name": "Use Case",
+      "alias": "UC",
+      "purpose": "Describe a coherent goal-oriented interaction with a system.",
+      "minimum": "Goal, actors, preconditions, main flow, alternatives and outcome.",
+      "example": "Authenticated customer selects an appointment, confirms an eligible cancellation and sees updated status; ineligible requests are denied.",
+      "domain": "Product definition",
+      "type": "use_case"
+    },
+    {
+      "name": "Requirement",
+      "alias": "REQ",
+      "purpose": "State one independently governable obligation.",
+      "minimum": "Single obligation, subject, applicability and evaluation method.",
+      "example": "The service shall permit authorized cancellation of eligible appointments.",
+      "domain": "Product definition",
+      "type": "requirement"
+    },
+    {
+      "name": "Business Rule",
+      "alias": "BR",
+      "purpose": "Express a condition governing behavior or decisions.",
+      "minimum": "Condition, rule and effect.",
+      "example": "Cancellation requires at least 24 hours' notice; otherwise the request is ineligible.",
+      "domain": "Product definition",
+      "type": "business_rule"
+    },
+    {
+      "name": "Entitlement",
+      "alias": "ENT",
+      "purpose": "Define access to a capability under stated conditions.",
+      "minimum": "Actor or package, capability and conditions.",
+      "example": "A booked customer may use self-service cancellation for their own eligible bookings.",
+      "domain": "Product definition",
+      "type": "entitlement"
+    },
+    {
+      "name": "Acceptance Criterion",
+      "alias": "AC",
+      "purpose": "Identify an observable acceptance condition for a subject.",
+      "minimum": "Observable acceptance condition and subject.",
+      "example": "An authorized eligible cancellation changes the booking status to cancelled.",
+      "domain": "Product definition",
+      "type": "acceptance_criterion"
+    },
+    {
+      "name": "Journey",
+      "alias": "UJ",
+      "purpose": "Represent a participant's path toward a goal.",
+      "minimum": "Goal, participants and stages.",
+      "example": "Find booking, request cancellation, receive confirmation.",
+      "domain": "Experience and behavior",
+      "type": "journey"
+    },
+    {
+      "name": "Stage",
+      "alias": "JS",
+      "purpose": "Describe a bounded part of a journey.",
+      "minimum": "Stage goal, entry conditions and exit conditions.",
+      "example": "Review the cancellation request before confirming it.",
+      "domain": "Experience and behavior",
+      "type": "stage"
+    },
+    {
+      "name": "Scenario",
+      "alias": "SC",
+      "purpose": "Describe an interaction or evaluation context.",
+      "minimum": "Context, actor and trigger.",
+      "example": "Customer attempts cancellation shortly before the cutoff.",
+      "domain": "Experience and behavior",
+      "type": "scenario"
+    },
+    {
+      "name": "Interaction",
+      "alias": "IX",
+      "purpose": "Describe an actor action and the product's response.",
+      "minimum": "Actor, action and response.",
+      "example": "Customer confirms; service displays the resulting booking status.",
+      "domain": "Experience and behavior",
+      "type": "interaction"
+    },
+    {
+      "name": "Experience",
+      "alias": "UX",
+      "purpose": "Express an experience-related obligation.",
+      "minimum": "Experience obligation. May be a requirement subtype as defined by the applicable schema.",
+      "example": "The confirmation must be understandable without contacting support.",
+      "domain": "Experience and behavior",
+      "type": "experience"
+    },
+    {
+      "name": "Interface",
+      "alias": "UI",
+      "purpose": "Specify a user-facing or interaction surface.",
+      "minimum": "Surface, behavior and states.",
+      "example": "Cancellation screen with loading, confirmation and ineligibility states.",
+      "domain": "Experience and behavior",
+      "type": "interface"
+    },
+    {
+      "name": "Design Rule",
+      "alias": "DS",
+      "purpose": "Define an applicable design constraint.",
+      "minimum": "Applicable design constraint.",
+      "example": "Status must be conveyed through readable text, not color alone.",
+      "domain": "Experience and behavior",
+      "type": "design_rule"
+    },
+    {
+      "name": "Usability Finding",
+      "alias": "UR",
+      "purpose": "Record a usability issue or observed experience outcome.",
+      "minimum": "Observed issue or outcome, method and evidence.",
+      "example": "A participant cannot identify the confirmation control during a fictional usability exercise.",
+      "domain": "Experience and behavior",
+      "type": "usability_finding"
+    },
+    {
+      "name": "Workflow",
+      "alias": "WF",
+      "purpose": "Specify a coordinated arrangement of activities for a goal; may reference Orchestrations and Collaborations.",
+      "minimum": "Goal, activity boundaries, role allocation, prerequisites, coordination and transition rules, outputs, completion, return and escalation paths; see AX-024.",
+      "example": "Standard cancellation workflow with an optional exception collaboration.",
+      "domain": "Experience and behavior",
+      "type": "workflow"
+    },
+    {
+      "name": "Orchestration",
+      "alias": "ORC",
+      "purpose": "Specify coordination logic determined before performance.",
+      "minimum": "Goal, triggers, referenced behavior, activities, transitions, conditions, dependencies, input and output contracts, errors and completion criteria; see AX-044.",
+      "example": "Authorize, check cutoff, request customer confirmation, cancel and display confirmation; deny ineligible requests.",
+      "domain": "Experience and behavior",
+      "type": "orchestration"
+    },
+    {
+      "name": "Collaboration",
+      "alias": "COL",
+      "purpose": "Specify goal-directed coordination dynamically determined during performance.",
+      "minimum": "Goal, eligible participants, capabilities, contracts, authority, information constraints, escalation and termination criteria; see AX-044.",
+      "example": "Customer, support representative and billing specialist resolve a permitted exception.",
+      "domain": "Experience and behavior",
+      "type": "collaboration"
+    },
+    {
+      "name": "Architecture Decision",
+      "alias": "ADR",
+      "purpose": "Record a technical decision and its rationale.",
+      "minimum": "Context, decision, alternatives, rationale and consequences.",
+      "example": "Evaluate cancellation eligibility on the server rather than relying on the interface.",
+      "domain": "Architecture and engineering",
+      "type": "architecture_decision"
+    },
+    {
+      "name": "Domain",
+      "alias": "DOM",
+      "purpose": "Define a bounded area of system responsibility.",
+      "minimum": "Boundary, responsibilities and interfaces.",
+      "example": "Appointment management domain.",
+      "domain": "Architecture and engineering",
+      "type": "domain"
+    },
+    {
+      "name": "Component",
+      "alias": "CMP",
+      "purpose": "Describe a system component and its responsibilities.",
+      "minimum": "Component purpose, responsibilities and dependencies.",
+      "example": "Appointment service owns booking state transitions.",
+      "domain": "Architecture and engineering",
+      "type": "component"
+    },
+    {
+      "name": "Interface Contract",
+      "alias": "CTR",
+      "purpose": "Define a system interface and its semantics.",
+      "minimum": "Interface, operations, semantics and compatibility.",
+      "example": "Cancellation operation and documented result semantics.",
+      "domain": "Architecture and engineering",
+      "type": "interface_contract"
+    },
+    {
+      "name": "Data Model",
+      "alias": "DM",
+      "purpose": "Specify the structure and invariants of data.",
+      "minimum": "Data structure, invariants and constraints.",
+      "example": "Appointment identity, owner, status and scheduled time.",
+      "domain": "Architecture and engineering",
+      "type": "data_model"
+    },
+    {
+      "name": "Security Control",
+      "alias": "SEC",
+      "purpose": "Specify a security objective and protective mechanism.",
+      "minimum": "Control objective and mechanism.",
+      "example": "Enforce booking ownership authorization on the server.",
+      "domain": "Architecture and engineering",
+      "type": "security_control"
+    },
+    {
+      "name": "Risk",
+      "alias": "RSK",
+      "purpose": "Describe a risk and its assessment basis.",
+      "minimum": "Risk scenario and likelihood and impact basis.",
+      "example": "Unauthorized booking cancellation.",
+      "domain": "Architecture and engineering",
+      "type": "risk"
+    },
+    {
+      "name": "Mitigation",
+      "alias": "MIT",
+      "purpose": "Describe a response to an identified risk.",
+      "minimum": "Response and owner.",
+      "example": "Enforce authorization checks and review negative cases.",
+      "domain": "Architecture and engineering",
+      "type": "mitigation"
+    },
+    {
+      "name": "Dependency",
+      "alias": "DEP",
+      "purpose": "Identify an external or internal dependency and its version constraints.",
+      "minimum": "Dependency identity and version constraints.",
+      "example": "Supported version of an appointment service dependency.",
+      "domain": "Architecture and engineering",
+      "type": "dependency"
+    },
+    {
+      "name": "Migration",
+      "alias": "MIG",
+      "purpose": "Specify a controlled transition of data or configuration.",
+      "minimum": "Preconditions, postconditions and recovery.",
+      "example": "Migrate booking status data while preserving ownership and recovery.",
+      "domain": "Architecture and engineering",
+      "type": "migration"
+    },
+    {
+      "name": "Configuration",
+      "alias": "CFG",
+      "purpose": "Express a configuration obligation for an environment.",
+      "minimum": "Configuration obligation and environment scope.",
+      "example": "Enable the approved cancellation policy in the intended environment.",
+      "domain": "Architecture and engineering",
+      "type": "configuration"
+    },
+    {
+      "name": "Task",
+      "alias": "TASK",
+      "purpose": "Define bounded work to be performed and evaluated.",
+      "minimum": "Objective, inputs, scope, deliverables, role, dependencies, criteria, authority; assignment and material activity history per AX-025 and AX-026.",
+      "example": "Implement booking ownership authorization against the approved requirement.",
+      "domain": "Architecture and engineering",
+      "type": "task"
+    },
+    {
+      "name": "Implementation Binding",
+      "alias": "IMP",
+      "purpose": "Bind an obligation to an immutable implementation target.",
+      "minimum": "Obligation references, immutable target revision, locator and scope of satisfaction.",
+      "example": "Bind the authorization requirement to a specific service revision and operation.",
+      "domain": "Architecture and engineering",
+      "type": "implementation_binding"
+    },
+    {
+      "name": "Change Proposal",
+      "alias": "CHG",
+      "purpose": "Describe a proposed governed change.",
+      "minimum": "Proposed changes, affected revisions, rationale, impact and disposition.",
+      "example": "Propose changing the cancellation window from 24 hours to 2 hours.",
+      "domain": "Architecture and engineering",
+      "type": "change_proposal"
+    },
+    {
+      "name": "Defect",
+      "alias": "DEF",
+      "purpose": "Record a discrepancy in a non-software deliverable or a general defect not classified as a Bug.",
+      "minimum": "Expected and observed behavior or quality, affected subject and version, reproduction or assessment basis, severity basis and disposition.",
+      "example": "A published help article contradicts the approved cancellation policy.",
+      "domain": "Architecture and engineering",
+      "type": "defect"
+    },
+    {
+      "name": "Bug",
+      "alias": "BUG",
+      "purpose": "Record incorrect software behavior; a software-specific Defect.",
+      "minimum": "Expected behavior, observed behavior, affected version, reproduction or investigation basis, severity basis, origin and disposition.",
+      "example": "A different customer can cancel another customer's appointment.",
+      "domain": "Architecture and engineering",
+      "type": "bug"
+    },
+    {
+      "name": "Test Plan",
+      "alias": "TP",
+      "purpose": "Organize an evaluation strategy and its cases.",
+      "minimum": "Scope, strategy and cases.",
+      "example": "Plan authorization, cutoff-boundary and confirmation evaluations.",
+      "domain": "Assurance and acceptance",
+      "type": "test_plan"
+    },
+    {
+      "name": "Test Case",
+      "alias": "TC",
+      "purpose": "Specify a planned evaluation, not a result.",
+      "minimum": "Subject, preconditions, actions, expected result and evaluation criteria; see AX-028.",
+      "example": "Attempt cancellation as a different customer; expect denial and unchanged booking state.",
+      "domain": "Assurance and acceptance",
+      "type": "test_case"
+    },
+    {
+      "name": "Verification Record",
+      "alias": "VFY",
+      "purpose": "Record an actual evaluation or an explicit not-run disposition.",
+      "minimum": "Subject and evaluation revisions, conditions, evaluator, disposition, evidence and limitations; see AX-029.",
+      "example": "Illustrative verification: unauthorized request denied under recorded conditions.",
+      "domain": "Assurance and acceptance",
+      "type": "verification_record"
+    },
+    {
+      "name": "Evidence",
+      "alias": "EV",
+      "purpose": "Identify information supporting an evaluation or claim.",
+      "minimum": "Source, locator, digest where applicable, and provenance.",
+      "example": "Identified test output supporting the recorded authorization result.",
+      "domain": "Assurance and acceptance",
+      "type": "evidence"
+    },
+    {
+      "name": "Audit Finding",
+      "alias": "AUD",
+      "purpose": "Record an observation evaluated against an audit criterion.",
+      "minimum": "Criterion, observation and evidence.",
+      "example": "Review identifies an incomplete approval record in a fictional baseline.",
+      "domain": "Assurance and acceptance",
+      "type": "audit_finding"
+    },
+    {
+      "name": "Exception",
+      "alias": "EXC",
+      "purpose": "Record a scoped authorized exception to an obligation.",
+      "minimum": "Obligation, rationale, scope, approver, expiry and compensating controls.",
+      "example": "A permitted temporary exception to a non-mandatory internal review condition.",
+      "domain": "Assurance and acceptance",
+      "type": "exception"
+    },
+    {
+      "name": "Approval Record",
+      "alias": "APR",
+      "purpose": "Record an authorized decision about an exact subject.",
+      "minimum": "Subject revision and digest, decision, actor, policy, scope, timestamp and authentication evidence.",
+      "example": "Approval of a particular proposed requirement revision under the applicable policy.",
+      "domain": "Assurance and acceptance",
+      "type": "approval_record"
+    },
+    {
+      "name": "Build",
+      "alias": "BLD",
+      "purpose": "Identify a produced build output and its provenance.",
+      "minimum": "Build inputs, output digest and provenance.",
+      "example": "Immutable service build from a specified source revision.",
+      "domain": "Release, operations and support",
+      "type": "build"
+    },
+    {
+      "name": "Release",
+      "alias": "REL",
+      "purpose": "Identify an accepted baseline and its associated outputs.",
+      "minimum": "Exact member reference set, build or deliverables, applicable policies, verification, exceptions and acceptance decisions; see AX-032.",
+      "example": "Release identifies the approved cancellation obligations, service build and current evidence.",
+      "domain": "Release, operations and support",
+      "type": "release"
+    },
+    {
+      "name": "Deployment",
+      "alias": "DPL",
+      "purpose": "Record actual delivery of a Release to an environment.",
+      "minimum": "Exact Release, target environment, immutable output reference, actor, time, result; see AX-032 and AX-033.",
+      "example": "Illustrative delivery of the cancellation release to a named environment.",
+      "domain": "Release, operations and support",
+      "type": "deployment"
+    },
+    {
+      "name": "Rollback",
+      "alias": "RBK",
+      "purpose": "Specify a controlled recovery procedure.",
+      "minimum": "Preconditions, recovery steps and validation.",
+      "example": "Restore the previous supported release and verify booking state.",
+      "domain": "Release, operations and support",
+      "type": "rollback"
+    },
+    {
+      "name": "Runbook",
+      "alias": "RUN",
+      "purpose": "Define an operational response procedure.",
+      "minimum": "Trigger, procedure, permissions and escalation.",
+      "example": "Investigate elevated cancellation failures using authorized actions.",
+      "domain": "Release, operations and support",
+      "type": "runbook"
+    },
+    {
+      "name": "Service Level Objective",
+      "alias": "SLO",
+      "purpose": "Define a service-level objective for an indicator.",
+      "minimum": "Indicator, objective, window and scope.",
+      "example": "Target successful cancellation operation availability over a defined window.",
+      "domain": "Release, operations and support",
+      "type": "slo"
+    },
+    {
+      "name": "Monitoring",
+      "alias": "MON",
+      "purpose": "Define what is monitored and how to respond.",
+      "minimum": "Monitored indicator or signal condition, response and owner.",
+      "example": "Monitor cancellation operation errors and notify the operations owner when threshold is exceeded.",
+      "domain": "Release, operations and support",
+      "type": "monitoring"
+    },
+    {
+      "name": "Incident",
+      "alias": "INC",
+      "purpose": "Record an operational event and its impact.",
+      "minimum": "Event, impact, timeline and status.",
+      "example": "Cancellation operation unavailable during a recorded fictional interval.",
+      "domain": "Release, operations and support",
+      "type": "incident"
+    },
+    {
+      "name": "Root Cause Finding",
+      "alias": "RCA",
+      "purpose": "Express an assessed causal conclusion or hypothesis.",
+      "minimum": "Causal conclusion or hypothesis, basis and uncertainty.",
+      "example": "Investigate whether a configuration change caused rejected cancellations.",
+      "domain": "Release, operations and support",
+      "type": "root_cause_finding"
+    },
+    {
+      "name": "Support Issue",
+      "alias": "SUP",
+      "purpose": "Record a customer support problem and its scope.",
+      "minimum": "Problem, affected scope and disposition.",
+      "example": "Customer asks for help cancelling inside the accepted cutoff.",
+      "domain": "Release, operations and support",
+      "type": "support_issue"
+    },
+    {
+      "name": "Feedback",
+      "alias": "FBK",
+      "purpose": "Record contextual feedback from a source.",
+      "minimum": "Feedback, context, source and privacy treatment.",
+      "example": "Customer suggests a shorter cancellation window.",
+      "domain": "Release, operations and support",
+      "type": "feedback"
+    },
+    {
+      "name": "Knowledge Item",
+      "alias": "KB",
+      "purpose": "Provide an applicable support answer.",
+      "minimum": "Support answer and applicability.",
+      "example": "Explain the accepted cancellation policy for the relevant release.",
+      "domain": "Release, operations and support",
+      "type": "knowledge_item"
+    },
+    {
+      "name": "Insight",
+      "alias": "INS",
+      "purpose": "Express a measured inference supported by evidence.",
+      "minimum": "Measured inference, evidence and relevant uncertainty or limitations.",
+      "example": "Observed cancellation time exceeds the 60-second target; causal explanation remains unknown.",
+      "domain": "Release, operations and support",
+      "type": "insight"
+    },
+    {
+      "name": "Improvement Action",
+      "alias": "ACT",
+      "purpose": "Define the intended improvement response, not the work assignment.",
+      "minimum": "Action, rationale, owner and evaluation criterion; corrective work may be represented by Tasks.",
+      "example": "Investigate and improve cancellation friction using the agreed success measure.",
+      "domain": "Release, operations and support",
+      "type": "improvement_action"
+    },
+    {
+      "name": "Retirement Record",
+      "alias": "RET",
+      "purpose": "Record actual discontinuation of a product or capability.",
+      "minimum": "Retired scope, date, decision, applicable release references, actual result, evidence and residual obligations; see AX-045.",
+      "example": "Retire phone-only cancellation after verified migration and customer notice.",
+      "domain": "Release, operations and support",
+      "type": "retirement_record"
+    },
+    {
+      "name": "Pricing Rule",
+      "alias": "PRC",
+      "purpose": "Define conditions governing price.",
+      "minimum": "Price conditions.",
+      "example": "Define whether an appointment package includes a cancellation fee.",
+      "domain": "Commercialization",
+      "type": "pricing_rule"
+    },
+    {
+      "name": "Package",
+      "alias": "PKG",
+      "purpose": "Define the included capabilities and entitlements.",
+      "minimum": "Capability and entitlement membership.",
+      "example": "Booking package includes eligible self-service cancellation.",
+      "domain": "Commercialization",
+      "type": "package"
+    },
+    {
+      "name": "Campaign",
+      "alias": "CAM",
+      "purpose": "Define a commercial campaign and intended measures.",
+      "minimum": "Goal, audience and measures.",
+      "example": "Inform booked customers about an available cancellation feature.",
+      "domain": "Commercialization",
+      "type": "campaign"
+    },
+    {
+      "name": "Claim",
+      "alias": "CLM",
+      "purpose": "Record a scoped assertion requiring support.",
+      "minimum": "Assertion, scope and evidence.",
+      "example": "Eligible customers can cancel online in the identified available release.",
+      "domain": "Commercialization",
+      "type": "claim"
+    },
+    {
+      "name": "Policy",
+      "alias": "POL",
+      "purpose": "State a normative obligation and its applicability.",
+      "minimum": "Normative obligation and applicability.",
+      "example": "Define the authority required to accept release changes.",
+      "domain": "Governance",
+      "type": "policy"
+    },
+    {
+      "name": "Standard",
+      "alias": "STD",
+      "purpose": "Identify a referenced or locally defined rule set.",
+      "minimum": "Referenced or local rule set.",
+      "example": "An applicable accessibility standard or internal rule set.",
+      "domain": "Governance",
+      "type": "standard"
+    },
+    {
+      "name": "Decision",
+      "alias": "DEC",
+      "purpose": "Record a decision distinct from the activity that implements it.",
+      "minimum": "Decision, rationale, authority and alternatives.",
+      "example": "Decide whether to investigate a shorter cancellation window.",
+      "domain": "Governance",
+      "type": "decision"
+    },
+    {
+      "name": "Role",
+      "alias": "ROLE",
+      "purpose": "Specify responsibilities and authority boundaries.",
+      "minimum": "Responsibility, authority, inputs and outputs; see AX-024.",
+      "example": "Product Manager proposes product intent within defined authority.",
+      "domain": "Governance",
+      "type": "role"
+    },
+    {
+      "name": "Gate",
+      "alias": "GATE",
+      "purpose": "Define criteria governing a decision or transition.",
+      "minimum": "Conditions, evidence and approval policy.",
+      "example": "Release readiness criteria and required authorized disposition.",
+      "domain": "Governance",
+      "type": "gate"
+    }
+  ],
+  "relations": [
+    {
+      "name": "derived_from",
+      "meaning": "The target is a material origin of the source intent or content. Derivation does not prove factual validity.",
+      "illustrative_direction": "Requirement -> User Story"
+    },
+    {
+      "name": "refines",
+      "meaning": "The source provides a more specific interpretation of upstream intent without unrelated obligations.",
+      "illustrative_direction": "Use Case -> User Story"
+    },
+    {
+      "name": "supported_by",
+      "meaning": "The source indication, finding, inference or claim has a reasoned basis in the target Source, Observation, Finding or other applicable supporting record.",
+      "illustrative_direction": "Finding -> Observation"
+    },
+    {
+      "name": "evidenced_by",
+      "meaning": "The source claim, evaluation or recorded result is substantiated by an identifiable Evidence record.",
+      "illustrative_direction": "Verification Record -> Evidence"
+    },
+    {
+      "name": "addresses",
+      "meaning": "The source intent, solution or corrective Task addresses a target Need, Problem, Objective, Bug or Defect. It is not proof of resolution.",
+      "illustrative_direction": "Task -> Bug"
+    },
+    {
+      "name": "contains",
+      "meaning": "The source Molecule or Composition references a member; Atom membership and acyclic containment follow AX-004.",
+      "illustrative_direction": "Feature Molecule -> Requirement"
+    },
+    {
+      "name": "depends_on",
+      "meaning": "The source requires the target as a prerequisite or dependency. Mandatory dependency cycles are prohibited.",
+      "illustrative_direction": "Task -> prerequisite Task"
+    },
+    {
+      "name": "constrained_by",
+      "meaning": "The source must comply with the target obligation, rule, policy or constraint.",
+      "illustrative_direction": "Requirement -> Business Rule"
+    },
+    {
+      "name": "conflicts_with",
+      "meaning": "The endpoints have known or suspected incompatibility requiring assessment; store symmetric conflict once.",
+      "illustrative_direction": "Business Rule -> incompatible Business Rule"
+    },
+    {
+      "name": "implements",
+      "meaning": "The source Implementation Binding realizes the target obligation or control within a declared scope.",
+      "illustrative_direction": "Implementation Binding -> Requirement"
+    },
+    {
+      "name": "plans_evaluation_of",
+      "meaning": "The source Test Case or registered evaluation specification plans evaluation of the target obligation or acceptance condition. No actual evaluation is asserted.",
+      "illustrative_direction": "Test Case -> Requirement"
+    },
+    {
+      "name": "evaluates",
+      "meaning": "The source Verification Record identifies an obligation or criterion actually evaluated; its recorded disposition states the result. No pass is implied. For not_run use an explicit typed subject reference, not an evaluates assertion.",
+      "illustrative_direction": "Verification Record -> Requirement"
+    },
+    {
+      "name": "supersedes",
+      "meaning": "The source revision or artifact replaces an earlier subject, with recorded rationale. The relation does not itself authorize the replacement.",
+      "illustrative_direction": "Rule revision 2 -> rule revision 1"
+    },
+    {
+      "name": "includes",
+      "meaning": "The source Release or registered baseline record owns exact membership references to its constituent records. This is not Molecule containment.",
+      "illustrative_direction": "Release -> Build"
+    },
+    {
+      "name": "deploys",
+      "meaning": "The source Deployment records delivery of the target exact Release; its result and environment remain explicit.",
+      "illustrative_direction": "Deployment -> Release"
+    },
+    {
+      "name": "triggered_by",
+      "meaning": "The source Task, Defect, Bug or Improvement Action responds to an originating artifact or event.",
+      "illustrative_direction": "Task -> Support Issue"
+    }
+  ],
+  "glossary": [
+    {
+      "term": "Artifact",
+      "definition": "A persistent, identifiable representation of information, intent, work, a decision or evidence."
+    },
+    {
+      "term": "Artifact type",
+      "definition": "The registered semantic category of an artifact, with defined purpose, permitted kinds, payload constraints and relationship rules."
+    },
+    {
+      "term": "Artifact kind",
+      "definition": "The organization of an artifact as an Atom, Molecule or Composition."
+    },
+    {
+      "term": "Atom",
+      "definition": "An artifact representing one coherent unit that can be independently governed."
+    },
+    {
+      "term": "Molecule",
+      "definition": "A reusable artifact grouping related Atoms to express one coherent purpose."
+    },
+    {
+      "term": "Composition",
+      "definition": "A structured, ordered representation of Atoms, Molecules and, where applicable, nested Compositions for a defined audience or scope."
+    },
+    {
+      "term": "Identity",
+      "definition": "The permanent reference that distinguishes an artifact within its declared exchange scope, independent of mutable location or classification."
+    },
+    {
+      "term": "Alias",
+      "definition": "An optional unambiguous human-readable name in a declared scope; it does not replace permanent identity in accepted references."
+    },
+    {
+      "term": "Revision",
+      "definition": "An immutable representation of an artifact at a defined point in its history."
+    },
+    {
+      "term": "Baseline",
+      "definition": "A selected set of exact artifact and implementation revisions controlled as a unit."
+    },
+    {
+      "term": "Relationship",
+      "definition": "A registered assertion made by a source artifact about a target artifact. Material accepted references resolve to exact revisions."
+    },
+    {
+      "term": "Actor",
+      "definition": "A human, AI agent or automated system participating in an activity. For material work and authority decisions the accountable actor is identified, not inferred from a persona or title."
+    },
+    {
+      "term": "Interaction actor",
+      "definition": "The participant in a product interaction, described at the appropriate level of abstraction, such as a customer or external service. A User Story or Use Case need not identify a particular authenticated individual."
+    },
+    {
+      "term": "Persona",
+      "definition": "A representation of target user context. It describes a user group or representative user, not authenticated participant identity or authority."
+    },
+    {
+      "term": "Role",
+      "definition": "Defined responsibilities, input and output boundaries, and authority constraints that an eligible actor may fulfill. Role prose alone does not enforce permissions."
+    },
+    {
+      "term": "Owner",
+      "definition": "The accountable role or principal responsible for an artifact or decision. Ownership is not necessarily authorship or unrestricted approval authority."
+    },
+    {
+      "term": "Author",
+      "definition": "The principal responsible for recording or proposing a particular revision. Authorship is part of provenance, not approval."
+    },
+    {
+      "term": "Authority",
+      "definition": "The applicable permission to make a decision or perform an action, established by policy and enforceable identity and capabilities where required."
+    },
+    {
+      "term": "Deliverable",
+      "definition": "An output of work, such as an artifact revision, implementation or native document. The output is not automatically accepted."
+    },
+    {
+      "term": "Verification",
+      "definition": "An activity that evaluates an obligation against an appropriate method and observable criterion."
+    },
+    {
+      "term": "Verification Record",
+      "definition": "An artifact recording an actual evaluation, exact subjects, applicable conditions, actual result and evidence."
+    },
+    {
+      "term": "Evidence",
+      "definition": "Identifiable information supporting a claim or evaluation, with provenance and applicable integrity metadata."
+    },
+    {
+      "term": "Approval",
+      "definition": "An authorized decision under a defined policy about an identified subject."
+    },
+    {
+      "term": "Approval Record",
+      "definition": "An artifact recording the approval decision, exact subject, authority, applicable policy and supporting authentication information."
+    },
+    {
+      "term": "Release",
+      "definition": "An artifact identifying an accepted baseline and associated outputs."
+    },
+    {
+      "term": "Deployment",
+      "definition": "An artifact recording actual delivery of a release to a target environment, with result and time."
+    },
+    {
+      "term": "Outcome",
+      "definition": "A realized effect or result in the customer, business or operational context. Not a standalone standard artifact type in v0.2. Represent intent, measurement, interpretation and follow-up using the appropriate distinct artifacts."
+    },
+    {
+      "term": "View",
+      "definition": "A representation derived from identified artifact revisions and, where applicable, authorized state records. It is not a competing authoritative copy."
+    },
+    {
+      "term": "Signal",
+      "definition": "An identifiable indication of a condition, change, event or pattern that may warrant attention."
+    },
+    {
+      "term": "Idea",
+      "definition": "A conceived possibility, not yet a commitment or established opportunity."
+    },
+    {
+      "term": "Task",
+      "definition": "A bounded assignment with purpose, inputs, permitted scope, deliverables, dependencies, criteria, role and authority."
+    },
+    {
+      "term": "Task history",
+      "definition": "Auditable, attributable records of material participation, attempts, transitions and outcomes linked to a Task. History entries are records, not a fourth artifact kind or a standalone Execution type."
+    },
+    {
+      "term": "Bug",
+      "definition": "A discrepancy between expected and observed software behavior. Corrective work is a Task."
+    },
+    {
+      "term": "Defect",
+      "definition": "A broader discrepancy in a product or deliverable; Bug is the software-specific type. Do not create duplicate authoritative records for the same discrepancy."
+    },
+    {
+      "term": "Workflow",
+      "definition": "A coordinated arrangement of activities and participants for a defined goal."
+    },
+    {
+      "term": "Orchestration",
+      "definition": "A Workflow specification with coordination logic defined in advance. Runtime inputs may select permitted branches."
+    },
+    {
+      "term": "Collaboration",
+      "definition": "A Workflow specification whose eligible participants dynamically determine coordination within predefined goals, authority, contracts and constraints."
+    },
+    {
+      "term": "Retirement",
+      "definition": "The controlled cessation of a product or capability, including transition and residual obligations."
+    },
+    {
+      "term": "Retirement Record",
+      "definition": "An artifact recording actual retirement scope, result, evidence and residual obligations."
+    },
+    {
+      "term": "PESTLE",
+      "definition": "An optional external-environment lens: political, economic, social, technological, legal and environmental factors. AXIOM governs the response, not the external environment."
+    }
+  ],
+  "lifecycle_activities": [
+    {
+      "name": "Sensing",
+      "question": "What is changing?",
+      "examples": [
+        "Signal",
+        "Source",
+        "Observation"
+      ]
+    },
+    {
+      "name": "Ideation and discovery",
+      "question": "What is worth investigating?",
+      "examples": [
+        "Idea",
+        "Research Question",
+        "Finding",
+        "Hypothesis",
+        "Experiment",
+        "Problem",
+        "Opportunity"
+      ]
+    },
+    {
+      "name": "Strategy",
+      "question": "What value should we pursue?",
+      "examples": [
+        "Objective",
+        "Metric",
+        "Market Segment",
+        "Positioning",
+        "Value Proposition",
+        "Decision"
+      ]
+    },
+    {
+      "name": "Product definition",
+      "question": "Who needs what and what must the product satisfy?",
+      "examples": [
+        "Persona",
+        "Need",
+        "Capability",
+        "Feature",
+        "User Story",
+        "Use Case",
+        "Requirement",
+        "Business Rule",
+        "Entitlement",
+        "Acceptance Criterion"
+      ]
+    },
+    {
+      "name": "Experience and behavior",
+      "question": "How should the product behave and be experienced?",
+      "examples": [
+        "Journey",
+        "Scenario",
+        "Interaction",
+        "Interface",
+        "Orchestration",
+        "Collaboration"
+      ]
+    },
+    {
+      "name": "Architecture",
+      "question": "How will obligations be realized?",
+      "examples": [
+        "Architecture Decision",
+        "Component",
+        "Interface Contract",
+        "Data Model",
+        "Security Control"
+      ]
+    },
+    {
+      "name": "Realization",
+      "question": "What work must be done?",
+      "examples": [
+        "Task",
+        "Bug",
+        "Implementation Binding",
+        "Configuration",
+        "Migration"
+      ]
+    },
+    {
+      "name": "Assurance",
+      "question": "What has actually been demonstrated?",
+      "examples": [
+        "Test Case",
+        "Verification Record",
+        "Evidence",
+        "Approval Record"
+      ]
+    },
+    {
+      "name": "Release and delivery",
+      "question": "What was accepted and actually delivered?",
+      "examples": [
+        "Build",
+        "Release",
+        "Deployment",
+        "Rollback"
+      ]
+    },
+    {
+      "name": "Commercialization",
+      "question": "What can we legitimately offer?",
+      "examples": [
+        "Package",
+        "Pricing Rule",
+        "Entitlement",
+        "Campaign",
+        "Claim"
+      ]
+    },
+    {
+      "name": "Operations and support",
+      "question": "What is happening in use?",
+      "examples": [
+        "Monitoring",
+        "Incident",
+        "Support Issue",
+        "Feedback",
+        "Knowledge Item",
+        "Observation"
+      ]
+    },
+    {
+      "name": "Evolution",
+      "question": "What have we learned and what should change?",
+      "examples": [
+        "Signal",
+        "Insight",
+        "Improvement Action",
+        "Change Proposal"
+      ]
+    },
+    {
+      "name": "Retirement",
+      "question": "How can we discontinue responsibly?",
+      "examples": [
+        "Decision",
+        "Migration",
+        "Task",
+        "Verification Record",
+        "Retirement Record"
+      ]
+    }
+  ],
+  "worked_example": {
+    "status": "fictional narrative examples, not canonical accepted records",
+    "intro": "The following appointment-management example is fictional. Maya represents customers with booked appointments. Sarah is a product manager, Emma a designer, David an engineer, Olivia a verifier, Daniel a support representative, Michael a release manager and Sophia an operations owner. Names illustrate roles, not actual authorship or authenticated identity. Values, results and approvals are illustrative; no real interviews, tests, deployment or retirement occurred.",
+    "records": [
+      {
+        "alias": "SIG-01",
+        "type_name": "Signal",
+        "illustrative_content": "Support contacts about cancellation appear to be increasing."
+      },
+      {
+        "alias": "IDE-01",
+        "type_name": "Idea",
+        "illustrative_content": "Consider online self-service cancellation."
+      },
+      {
+        "alias": "SRC-01",
+        "type_name": "Source",
+        "illustrative_content": "Fictional interview notes and support-contact records, with dated locators."
+      },
+      {
+        "alias": "OBS-01",
+        "type_name": "Observation",
+        "illustrative_content": "Interview participants report calling support to cancel."
+      },
+      {
+        "alias": "FND-01",
+        "type_name": "Finding",
+        "illustrative_content": "Cancellation friction exists outside business hours; sample limitations recorded."
+      },
+      {
+        "alias": "PER-01",
+        "type_name": "Persona",
+        "illustrative_content": "Maya represents booked customers who have limited time to call support."
+      },
+      {
+        "alias": "NEED-01",
+        "type_name": "Need",
+        "illustrative_content": "Booked customers need to cancel without contacting support."
+      },
+      {
+        "alias": "OPP-01",
+        "type_name": "Opportunity",
+        "illustrative_content": "Offer self-service cancellation; adoption and impact uncertain."
+      },
+      {
+        "alias": "DEC-01",
+        "type_name": "Decision",
+        "illustrative_content": "Pursue a bounded pilot, subject to authorization and risk review."
+      },
+      {
+        "alias": "OBJ-01",
+        "type_name": "Objective",
+        "illustrative_content": "Reduce cancellation effort during the pilot."
+      },
+      {
+        "alias": "KPI-01",
+        "type_name": "Metric",
+        "illustrative_content": "Median seconds from starting eligible cancellation to confirmation; illustrative baseline 120, target 60; pilot population, method and period stated."
+      },
+      {
+        "alias": "US-01",
+        "type_name": "User Story",
+        "illustrative_content": "As a customer with a booked appointment, I want to cancel online so that I do not have to contact support."
+      },
+      {
+        "alias": "US-02",
+        "type_name": "User Story",
+        "illustrative_content": "As a customer, I want to know the cancellation result so that I can plan accordingly."
+      },
+      {
+        "alias": "UC-01",
+        "type_name": "Use Case",
+        "illustrative_content": "Authenticated customer selects own booking; system checks eligibility; customer confirms; booking is cancelled; result displayed. Unauthorized or ineligible requests are denied."
+      },
+      {
+        "alias": "REQ-01",
+        "type_name": "Requirement",
+        "illustrative_content": "Permit an authorized customer to cancel an eligible appointment."
+      },
+      {
+        "alias": "REQ-02",
+        "type_name": "Requirement",
+        "illustrative_content": "Display confirmation after a successful cancellation."
+      },
+      {
+        "alias": "REQ-03",
+        "type_name": "Requirement",
+        "illustrative_content": "Evaluate cancellation time eligibility using the applicable policy."
+      },
+      {
+        "alias": "REQ-04",
+        "type_name": "Requirement",
+        "illustrative_content": "Prevent a customer from cancelling an appointment owned by another customer."
+      },
+      {
+        "alias": "BR-01",
+        "type_name": "Business Rule",
+        "illustrative_content": "At least 24 hours before scheduled time is required for standard cancellation; otherwise ineligible."
+      },
+      {
+        "alias": "AC-01",
+        "type_name": "Acceptance Criterion",
+        "illustrative_content": "Authorized eligible cancellation changes the booking status to cancelled."
+      },
+      {
+        "alias": "AC-02",
+        "type_name": "Acceptance Criterion",
+        "illustrative_content": "After successful cancellation, the customer can see confirmation."
+      },
+      {
+        "alias": "AC-03",
+        "type_name": "Acceptance Criterion",
+        "illustrative_content": "A request inside the cutoff is denied unless a separately authorized exception applies."
+      },
+      {
+        "alias": "AC-04",
+        "type_name": "Acceptance Criterion",
+        "illustrative_content": "A request for another customer's appointment is denied and the booking state remains unchanged."
+      },
+      {
+        "alias": "UI-01",
+        "type_name": "Interface",
+        "illustrative_content": "Cancellation surface, confirmation, ineligibility and error states."
+      },
+      {
+        "alias": "ORC-01",
+        "type_name": "Orchestration",
+        "illustrative_content": "Validate ownership, evaluate cutoff, obtain customer confirmation, cancel if permitted and display confirmation. Defined decline, error and retry handling."
+      },
+      {
+        "alias": "COL-01",
+        "type_name": "Collaboration",
+        "illustrative_content": "Resolve exceptional requests through eligible support and billing participants under supervisor authority; no override without authorization."
+      },
+      {
+        "alias": "WF-01",
+        "type_name": "Workflow",
+        "illustrative_content": "Standard cancellation with permitted escalation to exception collaboration."
+      },
+      {
+        "alias": "ADR-01",
+        "type_name": "Architecture Decision",
+        "illustrative_content": "Enforce ownership and eligibility on the server; alternatives and consequences recorded."
+      },
+      {
+        "alias": "TASK-01",
+        "type_name": "Task",
+        "illustrative_content": "Implement ownership and cutoff checks against exact requirements."
+      },
+      {
+        "alias": "TASK-02",
+        "type_name": "Task",
+        "illustrative_content": "Implement confirmation interface against REQ-02."
+      },
+      {
+        "alias": "TASK-03",
+        "type_name": "Task",
+        "illustrative_content": "Independently evaluate cancellation behavior."
+      },
+      {
+        "alias": "BUG-01",
+        "type_name": "Bug",
+        "illustrative_content": "Illustrative discovery: an unauthorized customer can cancel another customer's booking in an earlier build."
+      },
+      {
+        "alias": "TASK-04",
+        "type_name": "Task",
+        "illustrative_content": "Correct BUG-01 and submit immutable changes for evaluation."
+      },
+      {
+        "alias": "IMP-01",
+        "type_name": "Implementation Binding",
+        "illustrative_content": "Bind authorized eligible cancellation behavior to the immutable service revision and cancellation operation."
+      },
+      {
+        "alias": "IMP-02",
+        "type_name": "Implementation Binding",
+        "illustrative_content": "Bind unauthorized-cancellation prevention to the immutable service revision and ownership check."
+      },
+      {
+        "alias": "TC-01",
+        "type_name": "Test Case",
+        "illustrative_content": "Attempt unauthorized cancellation against REQ-04; expect denial and unchanged state."
+      },
+      {
+        "alias": "TC-02",
+        "type_name": "Test Case",
+        "illustrative_content": "Attempt authorized eligible cancellation against REQ-01; expect the booking status to become cancelled."
+      },
+      {
+        "alias": "VFY-01",
+        "type_name": "Verification Record",
+        "illustrative_content": "Illustrative actual evaluation of TC-01 against the corrected build: denied, state unchanged; exact conditions and evidence required."
+      },
+      {
+        "alias": "EV-01",
+        "type_name": "Evidence",
+        "illustrative_content": "Identified fictional test output with provenance and digest where applicable."
+      },
+      {
+        "alias": "APR-01",
+        "type_name": "Approval Record",
+        "illustrative_content": "Illustrative authorized acceptance of exact pilot baseline after all mandatory checks."
+      },
+      {
+        "alias": "BLD-01",
+        "type_name": "Build",
+        "illustrative_content": "Immutable service build, exact inputs and output digest."
+      },
+      {
+        "alias": "REL-01",
+        "type_name": "Release",
+        "illustrative_content": "Illustrative accepted pilot baseline with exact obligations, implementation, build, policies and current evidence; all mandatory checks assumed for this example only."
+      },
+      {
+        "alias": "DPL-01",
+        "type_name": "Deployment",
+        "illustrative_content": "Illustrative delivery of REL-01 to pilot environment, with actual-record fields and result."
+      },
+      {
+        "alias": "CLM-01",
+        "type_name": "Claim",
+        "illustrative_content": "Eligible booked customers can cancel online in the available pilot scope; requires evidence of actual availability."
+      },
+      {
+        "alias": "OBS-02",
+        "type_name": "Observation",
+        "illustrative_content": "Illustrative pilot median is 75 seconds for the defined population; sample size, period and method must be recorded."
+      },
+      {
+        "alias": "INS-01",
+        "type_name": "Insight",
+        "illustrative_content": "75 seconds exceeds the 60-second target; cause not yet established."
+      },
+      {
+        "alias": "SUP-01",
+        "type_name": "Support Issue",
+        "illustrative_content": "Customers report difficulty with the 24-hour window."
+      },
+      {
+        "alias": "ACT-01",
+        "type_name": "Improvement Action",
+        "illustrative_content": "Investigate reducing the cutoff and assess effects on customers and operations."
+      },
+      {
+        "alias": "CHG-01",
+        "type_name": "Change Proposal",
+        "illustrative_content": "Propose BR-01 revision 2 with a two-hour cutoff; assess requirements, orchestration, tests, evidence, help and commercial commitments."
+      },
+      {
+        "alias": "DEC-02",
+        "type_name": "Decision",
+        "illustrative_content": "Illustrative decision to retire the legacy phone-only cancellation capability after verified transition."
+      },
+      {
+        "alias": "MIG-01",
+        "type_name": "Migration",
+        "illustrative_content": "Plan supported transition for customers and records, with recovery and exit conditions."
+      },
+      {
+        "alias": "TASK-05",
+        "type_name": "Task",
+        "illustrative_content": "Notify affected customers and verify support continuity."
+      },
+      {
+        "alias": "RET-01",
+        "type_name": "Retirement Record",
+        "illustrative_content": "Illustrative completion of legacy capability retirement; record actual scope, evidence, residual support and lawful retention obligations."
+      }
+    ],
+    "assertions": [
+      {
+        "source_display": "FND-01 r1",
+        "relation": "supported_by",
+        "target_display": "OBS-01 r1"
+      },
+      {
+        "source_display": "NEED-01 r1",
+        "relation": "derived_from",
+        "target_display": "FND-01 r1"
+      },
+      {
+        "source_display": "OBJ-01 r1",
+        "relation": "addresses",
+        "target_display": "NEED-01 r1"
+      },
+      {
+        "source_display": "US-01 r1",
+        "relation": "addresses",
+        "target_display": "NEED-01 r1"
+      },
+      {
+        "source_display": "UC-01 r1",
+        "relation": "refines",
+        "target_display": "US-01 r1"
+      },
+      {
+        "source_display": "REQ-01 r1",
+        "relation": "derived_from",
+        "target_display": "UC-01 r1"
+      },
+      {
+        "source_display": "REQ-02 r1",
+        "relation": "derived_from",
+        "target_display": "US-02 r1"
+      },
+      {
+        "source_display": "REQ-03 r1",
+        "relation": "constrained_by",
+        "target_display": "BR-01 r1"
+      },
+      {
+        "source_display": "REQ-04 r1",
+        "relation": "derived_from",
+        "target_display": "UC-01 r1"
+      },
+      {
+        "source_display": "AC-04 r1",
+        "relation": "refines",
+        "target_display": "REQ-04 r1"
+      },
+      {
+        "source_display": "AC-01 r1",
+        "relation": "refines",
+        "target_display": "REQ-01 r1"
+      },
+      {
+        "source_display": "ORC-01 r1",
+        "relation": "constrained_by",
+        "target_display": "BR-01 r1"
+      },
+      {
+        "source_display": "TASK-04 r1",
+        "relation": "addresses",
+        "target_display": "BUG-01 r1"
+      },
+      {
+        "source_display": "IMP-01 r1",
+        "relation": "implements",
+        "target_display": "REQ-01 r1"
+      },
+      {
+        "source_display": "IMP-02 r1",
+        "relation": "implements",
+        "target_display": "REQ-04 r1"
+      },
+      {
+        "source_display": "TC-01 r1",
+        "relation": "plans_evaluation_of",
+        "target_display": "REQ-04 r1"
+      },
+      {
+        "source_display": "TC-02 r1",
+        "relation": "plans_evaluation_of",
+        "target_display": "REQ-01 r1"
+      },
+      {
+        "source_display": "VFY-01 r1",
+        "relation": "evaluates",
+        "target_display": "REQ-04 r1"
+      },
+      {
+        "source_display": "VFY-01 r1",
+        "relation": "evidenced_by",
+        "target_display": "EV-01 r1"
+      },
+      {
+        "source_display": "REL-01 r1",
+        "relation": "includes",
+        "target_display": "BLD-01 r1"
+      },
+      {
+        "source_display": "DPL-01 r1",
+        "relation": "deploys",
+        "target_display": "REL-01 r1"
+      },
+      {
+        "source_display": "INS-01 r1",
+        "relation": "supported_by",
+        "target_display": "OBS-02 r1"
+      },
+      {
+        "source_display": "ACT-01 r1",
+        "relation": "triggered_by",
+        "target_display": "SUP-01 r1"
+      }
+    ]
+  }
+}
