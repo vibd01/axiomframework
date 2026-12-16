@@ -4,91 +4,69 @@
 
 Every outcome traces back to intent.
 
-[Website](https://axiomframework.org) | [Complete Publication Series](publications/AXIOM_Complete_Publication_Series_v0.2.pdf) | [Specification](publications/04_AXIOM_Specification_v0.2.pdf) | [Conformance Standard](publications/05_AXIOM_Conformance_Standard_v0.2.pdf)
+**v0.3 working draft** · December 15, 2026 · Tarun Gaur
 
-**Version:** v0.2 Working Draft  
-**Author and Architect:** Tarun Gaur
+[Complete series (80-page PDF)](publications/AXIOM_Complete_Publication_Series_v0.3.pdf) · [Original documentation package (ZIP)](AXIOM_v0.3_Documentation.zip) · [Website](https://axiomframework.org)
 
-## About AXIOM
+AXIOM helps people and AI agents trace a product decision from its original intent through design, implementation, verification, operation and retirement. Teams can use it across tools and delivery methods.
 
-AXIOM is an independent, platform-agnostic framework for human and AI agent collaboration throughout the product journey, from idea to retirement.
+## Start here
 
-It aims to reduce ambiguity and improve the coherence, accountability and quality of product development. It connects intent, product knowledge, behavior, coordinated work, decisions, evidence and outcomes across the lifecycle. It is not a documentation framework, an engineering-only methodology or a mandate to use any particular tool, model, programming language or development process.
+- Read [The AXIOM Framework](source/02_AXIOM_Framework_v0.3.md) for the model and [AXIOM-CMM](source/08_AXIOM-CMM_v0.3.md) for examples of Context and Memory Management.
+- Use the [Specification](source/04_AXIOM_Specification_v0.3.md) to implement the requirements and the [Conformance Standard](source/05_AXIOM_Conformance_Standard_v0.3.md) to assess a declared scope.
+- For an existing project, follow the [migration guidance](AXIOM_v0.3_Migration.md). Earlier records retain the meaning of their original editions.
 
-## Foundational abstractions
+## What changed in v0.3
 
-| Abstraction | Meaning |
-|---|---|
-| Atom | One coherent, independently governable artifact. |
-| Molecule | A reusable grouping of related Atoms for a coherent purpose. |
-| Composition | A structured assembly of Atoms, Molecules and, where appropriate, other Compositions. |
+AXIOM now describes two families of primitives.
 
-Artifacts retain stable identities, revision history and provenance. Typed relationships preserve their meaning across contexts. Atomicity is semantic, not a measure of file size or sentence count.
+| Family | Question | Primitives |
+|---|---|---|
+| Structural | How is product knowledge organized? | An Atom expresses one independently governable meaning. A Molecule groups referenced Atoms. A Composition orders referenced artifacts. |
+| Cognitive | What should inform this decision? | Memory retains information for reuse. Context selects what applies to a particular actor, purpose, subject, state and time. |
 
-## From idea to retirement
+For example, a team remembers a standard 24-hour cancellation cutoff and a 12-hour pilot. For a booking 18 hours away, the answer depends on enrollment, the effective date and the applicable policy revision. Permission to act must be checked separately. [Explore the pilot in Publication 08, section 9](source/08_AXIOM-CMM_v0.3.md#9-a-rule-changes-during-a-pilot).
 
-AXIOM covers sensing and ideation, research, strategy, product definition, design, architecture, behavioral coordination, engineering, verification, release, deployment, commercialization, operations, customer support, improvement and retirement. These activities can overlap and recur. The framework does not prescribe a mandatory waterfall sequence.
-
-PESTLE is an optional lens on the external environment. AXIOM governs the interpretation of signals and the response to them.
-
-## What changed in v0.2
-
-- Separate User Story from Use Case, Actor from Role, and other independently meaningful concepts.
-- Introduce Signal and Idea, Orchestration and Collaboration, Bug and Retirement Record.
-- Define Task as the universal unit of work, with attributable material Task history instead of a standalone Execution artifact.
-- Separate planned evaluations, recorded results and evidence.
-- Clarify canonical relationships, revision-aware traceability and retirement obligations.
-
-The working draft contains 83 artifact types, 16 canonical relationship names, 19 principles and 45 normative clauses. The three foundational structural kinds remain unchanged.
+The draft covers eight Memory levels and three association types. It adds five principles for responsible recall, including how to preserve disagreement when consolidating information and how to withdraw stale guidance.
 
 ## Publications
 
-| No. | Publication | Purpose | Authority |
+Publications 04 and 05 are normative within this working draft. The other six are informative.
+
+| No. | Publication | PDF | Markdown |
 |---|---|---|---|
-| 01 | [The AXIOM Manifesto](publications/01_AXIOM_Manifesto_v0.2.pdf) | Mission, values and commitments | Informative |
-| 02 | [The AXIOM Framework](publications/02_AXIOM_Framework_v0.2.pdf) | Conceptual model and lifecycle methodology | Informative |
-| 03 | [The AXIOM Principles](publications/03_AXIOM_Principles_v0.2.pdf) | Foundational design principles | Informative |
-| 04 | [The AXIOM Specification](publications/04_AXIOM_Specification_v0.2.pdf) | Normative requirements AX-001 through AX-045 | Normative within the draft |
-| 05 | [The AXIOM Conformance Standard](publications/05_AXIOM_Conformance_Standard_v0.2.pdf) | Conformance profiles, assessment and evidence | Normative within the draft |
-| 06 | [AXIOM for Agentic Product Development](publications/06_AXIOM_Agentic_Product_Development_v0.2.pdf) | Human and AI agent collaboration | Informative |
-| 07 | [Built with AXIOM](publications/07_AXIOM_Built_with_AXIOM_v0.2.pdf) | Adoption guidance and responsible claims | Informative |
+| 01 | The AXIOM Manifesto | [PDF](publications/01_AXIOM_Manifesto_v0.3.pdf) | [Source](source/01_AXIOM_Manifesto_v0.3.md) |
+| 02 | The AXIOM Framework | [PDF](publications/02_AXIOM_Framework_v0.3.pdf) | [Source](source/02_AXIOM_Framework_v0.3.md) |
+| 03 | The AXIOM Principles | [PDF](publications/03_AXIOM_Principles_v0.3.pdf) | [Source](source/03_AXIOM_Principles_v0.3.md) |
+| 04 | The AXIOM Specification | [PDF](publications/04_AXIOM_Specification_v0.3.pdf) | [Source](source/04_AXIOM_Specification_v0.3.md) |
+| 05 | The AXIOM Conformance Standard | [PDF](publications/05_AXIOM_Conformance_Standard_v0.3.pdf) | [Source](source/05_AXIOM_Conformance_Standard_v0.3.md) |
+| 06 | AXIOM for Agentic Product Development | [PDF](publications/06_AXIOM_Agentic_Product_Development_v0.3.pdf) | [Source](source/06_AXIOM_Agentic_Product_Development_v0.3.md) |
+| 07 | Built with AXIOM | [PDF](publications/07_AXIOM_Built_with_AXIOM_v0.3.pdf) | [Source](source/07_AXIOM_Built_with_AXIOM_v0.3.md) |
+| 08 | AXIOM-CMM (Context and Memory Management) | [PDF](publications/08_AXIOM-CMM_v0.3.pdf) | [Source](source/08_AXIOM-CMM_v0.3.md) |
 
-[Read the complete publication series (PDF)](publications/AXIOM_Complete_Publication_Series_v0.2.pdf). The combined edition is a convenience copy, not an additional normative publication.
+The combined PDF is a bookmarked compilation of the eight original publications. The ZIP preserves the original manuscripts, PDFs, companion documents, project guidance, license files and checksum manifest.
 
-## How to use the framework
+## Assessment and evidence
 
-- **New readers:** Begin with the Manifesto, Framework and Principles.
-- **Product leaders, designers and architects:** Read the Framework and Principles, then consult the Specification for exact semantics.
-- **Engineering teams and tool developers:** Use the Specification and Conformance Standard.
-- **Human and AI agent teams:** Read the Agentic Product Development guide alongside the normative publications.
-- **Adopters and reviewers:** Consult Built with AXIOM and the Conformance Standard before making claims.
+The draft contains 24 principles, 83 standard artifact types, 16 canonical relationship names and requirements AX-001 through AX-045. Projects and implementations must declare whether Context and Memory Management applies and identify the decisions and stores in scope.
 
-## Repository guidance
+The four profiles remain Core, Governed, Lifecycle and Agentic. Where applicable, assess CMM-01 through CMM-08 alongside the selected profile using cases T01 through T13. The cases describe expected observations. The package includes no executable conformance suite or certification. Adoption alone does not establish conformance.
 
-- [Publication PDFs](publications/)
-- [Editable manuscripts and structured editorial content](source/)
-- [Project-wide semantic and delivery rules](AXIOM_RULES.md)
-- [Change log and website migration guidance](AXIOM_v0.2_Change_Log_and_Website_Migration.md)
-- [Publication verification report](AXIOM_v0.2_Publication_Verification.md)
-- [Previous v0.1 edition in Git history](https://github.com/vibd01/axiomframework/tree/1771fea1172730830aaccc726df1d82d79ff2bd8)
+## Reference and project guidance
 
-The editorial JSON is a publication content projection, not an executable schema, canonical record registry or accepted scenario fixture.
+- [Terminology reference and bibliography](companions/AXIOM_v0.3_Terminology_Reference_and_Bibliography.md) and [terminology audit](companions/AXIOM_v0.3_Terminology_Audit.md)
+- [Project vision](AXIOM_VISION.md) and [operating rules](AXIOM_RULES.md), both proposed for owner review
+- [Change log and migration](AXIOM_v0.3_Migration.md) and [document verification](AXIOM_v0.3_Verification.md)
+- Previous editions in Git history, [v0.2](https://github.com/vibd01/axiomframework/tree/a053be287824b6f48ae45fce60eb0ebff5fead7b) and [v0.1](https://github.com/vibd01/axiomframework/tree/1771fea1172730830aaccc726df1d82d79ff2bd8)
 
-## Project status and conformance
+## Verify the downloads
 
-v0.2 supersedes v0.1 as the current working draft in this repository. It is not a ratified or independently implementation-validated standard. The four conformance profiles remain Core, Governed, Lifecycle and Agentic. Consult Publication 05 for the applicable assessment requirements.
+From the repository root, run `sha256sum -c SHA256SUMS` to verify the v0.3 repository files, including the compiled PDF and original ZIP. To verify the 25 files inside the ZIP, extract it into a separate directory and run the same command there. The [original package manifest](AXIOM_v0.3_Package_SHA256SUMS) uses the package's own paths and capitalization.
 
-Adoption is not evidence of conformance. Full executable schemas, endpoint registries, executable conformance tests, independent semantic review and implementation validation remain future work. Prospective integrations are not claims of completed functionality.
+## Feedback and licensing
 
-## Feedback
+When reporting an issue, include the edition, publication, section or clause, the observed problem and its impact. Suggestions with examples and supporting evidence are welcome.
 
-Constructive criticism, independent evaluation and adoption feedback are welcome. Identify the publication, version and clause or section, and explain the issue, impact and supporting rationale.
+The [AXIOM Dual License 1.0.0](LICENSE) governs use. See the [Commercial Authorization Template](COMMERCIAL_AUTHORIZATION_TEMPLATE.md) for commercial use.
 
-## Licensing and use
-
-See the [AXIOM Dual License](LICENSE) and [Commercial Authorization Template](COMMERCIAL_AUTHORIZATION_TEMPLATE.md). Public accessibility is not unrestricted permission to use the framework commercially. The existing license terms govern use.
-
-## Author and architect
-
-**Tarun Gaur**  
-[LinkedIn](https://www.linkedin.com/in/appliedagi) | [AXIOM Framework](https://axiomframework.org)
+**Author and architect** · [Tarun Gaur](https://www.linkedin.com/in/appliedagi) · [AXIOM Framework](https://axiomframework.org)
